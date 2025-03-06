@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-r)8!2#-0d_zup4&b*v8vjazuhyd120-(*l^2n$wjsb8pmn)nom
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['render-proj-1ek0.onrender.com']
 
 
 # Application definition
@@ -87,13 +87,14 @@ WSGI_APPLICATION = 'blog_web.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'myposgre_ejaj',   # Tên database
-        'USER': 'myuser',   # Tên user
-        'PASSWORD': 'IC0x1i9gLanS65JV19mB8gC7O5fJSNaY',    # Mật khẩu user
-        'HOST': 'dpg-cv47mt8gph6c73ac6d1g-a.singapore-postgres.render.com',            # Hoặc IP của server PostgreSQL
+        'NAME': 'blog_app_db_ocrr',   # Tên database
+        'USER': 'blog_app_user',   # Tên user
+        'PASSWORD': 'JVXEticlbNiUo1IdKQLjI1uRvxILYgM9',    # Mật khẩu user
+        'HOST': 'dpg-cv4njrin91rc73e3n5eg-a.oregon-postgres.render.com',            # Hoặc IP của server PostgreSQL
         'PORT': '5432',                 # Cổng mặc định PostgreSQL
     }
 }
+# postgresql://blog_app_user:JVXEticlbNiUo1IdKQLjI1uRvxILYgM9@dpg-cv4njrin91rc73e3n5eg-a.oregon-postgres.render.com/blog_app_db_ocrr
 
 
 # Password validation
