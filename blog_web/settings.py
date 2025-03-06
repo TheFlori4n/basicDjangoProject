@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-r)8!2#-0d_zup4&b*v8vjazuhyd120-(*l^2n$wjsb8pmn)nom'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = ['basicdjangoproject.onrender.com']
 
