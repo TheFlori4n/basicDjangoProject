@@ -20,7 +20,6 @@ from django.contrib.staticfiles.urls import staticfiles_urlpatterns
 
 
 
-app_name = 'accountApp'
 
 urlpatterns = [
     path('admin/', admin.site.urls),
